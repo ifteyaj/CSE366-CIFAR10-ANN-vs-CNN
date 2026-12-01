@@ -1,0 +1,9 @@
+# Keep draft/final report files local until ready
+REPORT.md
+*.docx
+
+# OS and Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
