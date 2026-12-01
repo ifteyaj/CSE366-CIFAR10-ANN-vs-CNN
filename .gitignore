@@ -1,5 +1,6 @@
-# Keep draft/final report files local until ready
+# Keep draft/final report and presentation notes local
 REPORT.md
+PRESENTATION_NOTES.md
 *.docx
 
 # OS and Python artifacts

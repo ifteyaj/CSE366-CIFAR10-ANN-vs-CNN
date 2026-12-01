@@ -29,5 +29,4 @@ A university AI project comparing a fully connected Artificial Neural Network (A
 | `REFERENCE_ANALYSIS.md` | Review and fixes over the reference notebook |
 | `PROJECT_PLAN.md` | Experimental design and fairness rules |
 | `PROGRESS.md` | Project task checklist |
-| `PRESENTATION_NOTES.md` | Concise explanations and faculty Q&A notes |
 | `ISSUES.md` | Logged issues and resolutions |
