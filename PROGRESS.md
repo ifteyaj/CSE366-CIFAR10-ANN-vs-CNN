@@ -37,4 +37,4 @@ Update this after every step. Mark items [x] only when they are done and verifie
 - [x] Comparison table completed
 - [x] REPORT.md drafted
 - [x] PRESENTATION_NOTES.md completed
-- [ ] Final Kaggle notebook exported and saved
+- [x] Final Kaggle notebook exported and saved (`notebook/cifar10-ann-vs-cnn.ipynb`)

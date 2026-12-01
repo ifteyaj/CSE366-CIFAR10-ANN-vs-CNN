@@ -30,6 +30,7 @@ automatically by `tensorflow.keras.datasets.cifar10.load_data()`.
 | REPORT.md | Academic report draft |
 | PRESENTATION_NOTES.md | Explanations and likely faculty questions |
 | ISSUES.md | Errors and fixes |
+| CODE_LOG.md | Step-by-step notebook code log and verified outputs |
 
 ## Status
-Experiments and documentation logs complete (`47.50%` ANN, `67.73%` Baseline CNN, `78.86%` Improved CNN). Final Kaggle `.ipynb` export, figures, and final report upload pending (see placeholders in `notebook/`, `figures/`, and `report/`).
+Experiments, documentation logs, and exported Kaggle notebook (`notebook/cifar10-ann-vs-cnn.ipynb`) complete (`47.50%` ANN, `67.73%` Baseline CNN, `78.86%` Improved CNN). Final figures and final report upload pending (see placeholders in `figures/` and `report/`).
